@@ -5,15 +5,17 @@ jDTO is an annotation based java code generator for DTOs or similar classes.
 Here is a usage example, we have this entity class like this:
 
 `
-@GenerateDto
 @Entity
 @Table(name = "ROOM")
 public class ExampleObject {
 	 private int number;
+
 	 private Date date;
+
 	 private Collection<String> listOfStrings;
 	 private Collection<Integer> listOfInts;
 	 private Collection<Date> listOfDates;
+
          // more methods..
 }`
 We add the annotations:
