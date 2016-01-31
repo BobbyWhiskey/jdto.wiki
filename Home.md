@@ -2,6 +2,8 @@ Welcome to the jDTO wiki!
 
 jDTO is an annotation based java code generator for DTOs or similar classes.
 
+For examples on how to use the code see project jdto-exemples
+
 Here is a usage example, we have this entity class like this:
 
 `
